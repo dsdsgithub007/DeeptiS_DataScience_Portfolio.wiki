@@ -10,17 +10,17 @@
 > Instructions for completing the project
 > ### Step 1. Open the data file and study the general information
 > ### Step 2. Prepare the data
-* > Replace the column names (make them lowercase).
-* > Convert the data to the required types.
-* > Describe the columns where the data types have been changed and why.
-* > If necessary, decide how to deal with missing values:
-* > Explain why you filled in the missing values as you did or why you decided to leave them blank.
-* > Why do you think the values are missing? Give possible reasons.
-* > Pay attention to the abbreviation TBD (to be determined). Specify how you intend to handle such cases.
-> Calculate the total sales (the sum of sales in all regions) for each game and put these values in a separate column.
+> - Replace the column names (make them lowercase).
+> - Convert the data to the required types.
+> - Describe the columns where the data types have been changed and why.
+> - If necessary, decide how to deal with missing values:
+> - Explain why you filled in the missing values as you did or why you decided to leave them blank.
+> - Why do you think the values are missing? Give possible reasons.
+> - Pay attention to the abbreviation TBD (to be determined). Specify how you intend to handle such cases.
+> - Calculate the total sales (the sum of sales in all regions) for each game and put these values in a separate column.
 > ### Step 3. Analyze the data
-* > Look at how many games were released in different years. Is the data for every period significant?
-* > Look at how sales varied from platform to platform. Choose the platforms with the greatest total sales and build a distribution based on data for each year. Find platforms that used to be popular but now have zero sales. How long does it generally take for new platforms to appear and old ones to fade?
+> - Look at how many games were released in different years. Is the data for every period significant?
+> - Look at how sales varied from platform to platform. Choose the platforms with the greatest total sales and build a distribution based on data for each year. Find platforms that used to be popular but now have zero sales. How long does it generally take for new platforms to appear and old ones to fade?
 * > Determine what period you should take data for. To do so, look at your answers to the previous questions. The data should allow you to build a prognosis for 2017.
 * > Work only with the data that you've decided is relevant. Disregard the data for previous years.
 * > Which platforms are leading in sales? Which ones are growing or shrinking? Select several potentially profitable platforms.
