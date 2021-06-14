@@ -1,5 +1,3 @@
-[DS002_RealEstatePropertyValues.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS002_RealEstatePropertyValues.ipynb)
-
 > - You will have the data from a real estate agency. It is an archive of sales ads for realty in St. Petersburg, Russia, and the surrounding areas collected over the past few years. 
 > - You’ll need to learn how to determine the market value of real estate properties. x
 > - You’ll need to learn how to determine the market value of real estate properties. Your task is to define the parameters. This will make it possible to build an automated system that is capable of detecting anomalies and fraudulent activity.
