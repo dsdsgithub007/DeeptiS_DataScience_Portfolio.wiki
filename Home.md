@@ -12,3 +12,4 @@ Following is the list of my projects.
 1. [DS001_ApartmentSales](https://github.com/dsdsgithub007/dsds007/wiki/DS001_ApartmentSales)
 2. [DS002_RealEstatePropertyValues](https://github.com/dsdsgithub007/dsds007/wiki/DS002_RealEstatePropertyValues)
 3. [DS003_TelecomCompanyPlans](https://github.com/dsdsgithub007/dsds007/wiki/DS003_TelecomCompanyPlans)
+4. [DS004_VideoGamesAnalysis](https://github.com/dsdsgithub007/dsds007/wiki/DS004_VideoGamesAnalysis)
