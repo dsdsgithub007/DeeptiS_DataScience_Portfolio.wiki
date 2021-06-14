@@ -1,4 +1,3 @@
-[DS001_ApartmentSales.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS001_ApartmentSales.ipynb)
 > This project prepares a report for a bank’s loan division. Find out if a customer’s marital status and number of children have an impact on whether they will default on a loan. The bank already has some data on customers’ credit worthiness. The report report will be considered when building a credit score for a potential customer. A credit score is used to evaluate the ability of a potential borrower to repay their loan. Identify the following from the dataset:
 
 > * Is there a connection between having kids and repaying a loan on time?
