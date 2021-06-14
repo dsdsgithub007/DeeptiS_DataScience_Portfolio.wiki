@@ -3,3 +3,4 @@
 1. [DS003_TelecomCompanyPlans.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS003_TelecomCompanyPlans.ipynb)
 1. [DS004_VideoGamesAnalysis.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS004_VideoGamesAnalysis.ipynb)
 1. [DS005_RideSharingAnalysis.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS005_RideSharingAnalysis.ipynb)
+1. [DS006_MobileMLModelRightPlan.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS006_MobileMLModelRightPlan.ipynb)
