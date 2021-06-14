@@ -34,12 +34,12 @@
 
 > ### Step 3. Analyze the data																									
 > Describe the customers' behavior. Find the minutes, texts, and volume of data the users of each plan require per month. Calculate the mean, variance, and standard deviation. Plot histograms. Describe the distributions.																									
-> Step 4. Test the hypotheses																									
+> ### Step 4. Test the hypotheses																									
 > The average revenue from users of Ultimate and Surf calling plans differs.																									
 > The average revenue from users in NY-NJ area is different from that of the users from other regions.																									
 > You decide what alpha value to use.																									
 
-> ### Explain:																									
+> **Explain**:																									
 > How you formulated the null and alternative hypotheses.																									
 > What criterion you used to test the hypotheses and why.																									
 
@@ -84,4 +84,4 @@
 > * usd_per_minute — price per minute after exceeding the package limits (e.g., if the package includes 100 minutes, the 101st minute will be charged)																									
 > * usd_per_message — price per text after exceeding the package limits																									
 > * usd_per_gb — price per extra gigabyte of data after exceeding the package limits (1 GB = 1024 megabytes)																									
-> 																																																	
+																																															
