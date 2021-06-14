@@ -9,5 +9,5 @@ Please note:
 
 Following is the list of my projects.
 
-1. [DS001_ApartmentSales](https://github.com/dsdsgithub007/dsds007/wiki/DS001_ApartmentSales.ipynb)
-2. [DS002_RealEstatePropertyValues](https://github.com/dsdsgithub007/dsds007/wiki/DS002_RealEstatePropertyValues.ipynb)
+1. [DS001_ApartmentSales](https://github.com/dsdsgithub007/dsds007/wiki/DS001_ApartmentSales)
+2. [DS002_RealEstatePropertyValues](https://github.com/dsdsgithub007/dsds007/wiki/DS002_RealEstatePropertyValues)
