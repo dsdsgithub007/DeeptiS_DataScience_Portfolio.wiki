@@ -3,8 +3,8 @@ Welcome to the dsds007 wiki!
 I have recently completed the Practicum Data Science bootcamp with 18 real world projects.
 This is a repository of my Data Science projects that I have completed.
 
-The description of each project can be found in the pages.
-You can directly go to the code using the sidebar.
+Each project has its own project page.
+You can go to the code using the side bar.
 
 Following is the list of projects on my github:
 
