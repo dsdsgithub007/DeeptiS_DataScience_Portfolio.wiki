@@ -15,3 +15,4 @@ Following is the list of my projects.
 1. [DS004_VideoGamesAnalysis](https://github.com/dsdsgithub007/dsds007/wiki/DS004_VideoGamesAnalysis)
 1. [DS005_RideSharingAnalysis](https://github.com/dsdsgithub007/dsds007/wiki/DS005_RideSharingAnalysis)
 1. [DS006_MobileMLModelRightPlan](https://github.com/dsdsgithub007/dsds007/wiki/DS006_MobileMLModelRightPlan)
+1. [DS007_BankCustomerChurnMLModel](https://github.com/dsdsgithub007/dsds007/wiki/DS007_BankCustomerChurnMLModel)
