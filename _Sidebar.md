@@ -6,3 +6,4 @@
 1. [DS006_MobileMLModelRightPlan.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS006_MobileMLModelRightPlan.ipynb)
 1. [DS007_BankCustomerChurnMLModel.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS007_BankCustomerChurnMLModel.ipynb)
 1. [DS008_OilWellRegion_MLModel.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS008_OilWellRegion_MLModel.ipynb)
+1. [DS009_GoldRecovery_MLModel.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS009_GoldRecovery_MLModel.ipynb)
