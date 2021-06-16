@@ -8,7 +8,7 @@ Please note:
 2) Code Files are in the sidebar.
 Following is the list of my projects. Looking forward to your suggestions and input. Thank you.
 
-1. [DS001_ApartmentSales](https://github.com/dsdsgithub007/dsds007/wiki/DS001_ApartmentSales)
+1. [DS001_BanksLoanPotentialCustomer](https://github.com/dsdsgithub007/dsds007/wiki/DS001_BanksLoanPotentialCustomer)
 1. [DS002_RealEstatePropertyValues](https://github.com/dsdsgithub007/dsds007/wiki/DS002_RealEstatePropertyValues)
 1. [DS003_TelecomCompanyPlans](https://github.com/dsdsgithub007/dsds007/wiki/DS003_TelecomCompanyPlans)
 1. [DS004_VideoGamesAnalysis](https://github.com/dsdsgithub007/dsds007/wiki/DS004_VideoGamesAnalysis)
