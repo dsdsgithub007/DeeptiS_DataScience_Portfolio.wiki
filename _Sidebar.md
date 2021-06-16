@@ -13,3 +13,4 @@
 1. [DS013_MovieReviewsClassification.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS013_MovieReviewsClassification.ipynb)
 1. [DS014_ComputerVisionAgeDetection.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS014_ComputerVisionAgeDetection.ipynb)
 1. [DS015_TelecomClientChurnPrediction.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS015_TelecomClientChurnPrediction.ipynb)
+1. [DS016_ScentBirdUserChurnPrediction.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS016_ScentBirdUserChurnPrediction.ipynb)
