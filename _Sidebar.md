@@ -8,3 +8,5 @@
 1. [DS008_OilWellRegion_MLModel.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS008_OilWellRegion_MLModel.ipynb)
 1. [DS009_GoldRecovery_MLModel.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS009_GoldRecovery_MLModel.ipynb)
 1. [DS010_InsuranceCompany_MLModel.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS010_InsuranceCompany_MLModel.ipynb)
+1. [DS011_CarSalesMarketValuePrediction.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS011_CarSalesMarketValuePrediction.ipynb)
+1. [DS012_TaxiOrdersHourlyForecast.ipynb](https://github.com/dsdsgithub007/dsds007/blob/main/DS012_TaxiOrdersHourlyForecast.ipynb)
