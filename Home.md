@@ -23,3 +23,4 @@ Following is the list of my projects.
 1. [DS012_TaxiOrdersHourlyForecast](https://github.com/dsdsgithub007/dsds007/wiki/DS012_TaxiOrdersHourlyForecast)
 1. [DS013_MovieReviewsClassification](https://github.com/dsdsgithub007/dsds007/wiki/DS013_MovieReviewsClassification)
 1. [DS014_ComputerVisionAgeDetection](https://github.com/dsdsgithub007/dsds007/wiki/DS014_ComputerVisionAgeDetection)
+1. [DS015_TelecomClientChurnPrediction](https://github.com/dsdsgithub007/dsds007/wiki/DS015_TelecomClientChurnPrediction)
