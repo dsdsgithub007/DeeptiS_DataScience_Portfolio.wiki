@@ -7,7 +7,6 @@
 > * To start working on the task, you'll have a set of photographs of people with their ages indicated.
 
 > ### Project Instructions
-> * Pass a quiz to verify your understanding of the project statement.
 > * Perform exploratory data analysis to get an overall impression of the dataset.
 > * Train and evaluate the model (it needs to be done on the GPU platform).
 > * Combine your code, output and findings (from the previous points) in the final Jupyter notebook.
