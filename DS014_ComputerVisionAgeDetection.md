@@ -9,6 +9,6 @@
 > ### Project Instructions
 > * Perform exploratory data analysis to get an overall impression of the dataset.
 > * Train and evaluate the model (it needs to be done on the GPU platform).
-> * Combine your code, output and findings (from the previous points) in the final Jupyter notebook.
+> * Combine your code, output and findings (from the previous points).
 > * Make conclusions of the model evaluation, add them to the notebook.
 > * Project reviewers will review your final notebook.
