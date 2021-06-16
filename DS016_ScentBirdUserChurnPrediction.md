@@ -50,7 +50,7 @@
 > * Sex
 > * income_tier – expected user’s income range
 
-> ### * Ya_practicum_(good/bad)_events_dataset
+> ### Ya_practicum_(good/bad)_events_dataset
 > * Subscription_hash – hashed subscription id (key)
 > * Minutes_from_registration – diff in minutes from registration to event
 > * Browser_name
