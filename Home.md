@@ -5,9 +5,8 @@ This is a repository of my Data Science projects that I have completed.
 
 Please note: 
 1) Each project has its own project page.
-2) You can go to the code using the side bar.
-
-Following is the list of my projects.
+2) Code Files are in the sidebar.
+Following is the list of my projects. Looking forward to your suggestions and input. Thank you.
 
 1. [DS001_ApartmentSales](https://github.com/dsdsgithub007/dsds007/wiki/DS001_ApartmentSales)
 1. [DS002_RealEstatePropertyValues](https://github.com/dsdsgithub007/dsds007/wiki/DS002_RealEstatePropertyValues)
